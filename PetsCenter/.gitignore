@@ -1,0 +1,43 @@
+# Archivos de usuario
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Archivos de compilación
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Tt]emp/
+*.cache
+*.zip
+*.tar.gz
+
+# Configuración local
+.vs/
+.vscode/
+.idea/
+*.db
+*.sqlite
+
+# Configuración de Docker y otros
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# Archivos del sistema
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Paquetes NuGet
+*.nupkg
+packages/
+
+# Publicaciones
+publish/
+out/
+
+# Logs
+*.log
+logs/
